@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "name": "Abhishek",
+      "age": 29,
+      "location": "Noida",
+      "id": "b8ac"
+    },
+    {
+      "name": "Neha Chaudhary",
+      "age": 21,
+      "location": "Gorkhpur",
+      "id": "9bf4"
+    }
+  ]
+}
